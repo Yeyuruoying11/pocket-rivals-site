@@ -313,16 +313,16 @@
     },
     {
       "name": "彩色 TFT 屏",
-      "model": "Adafruit 3.2\" TFT breakout v2.3，ILI9341 240×320，带触摸和 microSD（都不用）",
+      "model": "Adafruit 1743：3.2\" TFT 触摸屏 breakout，ILI9341 240×320，带 microSD 槽（触摸和 SD 都不用）",
       "qty": 2,
-      "status": "have",
+      "status": "buy",
       "iface": "SPI",
       "owner": "harvey",
-      "use": "每个玩家独立的游戏画面；2026-11-18 定为正式屏",
+      "use": "每个玩家独立的游戏画面；现在用的是实验室的旧板，11-21 决定买 2 块新的（Adafruit $34.95 / 块）",
       "en": {
         "name": "Color TFT screen",
-        "model": "Adafruit 3.2\" TFT breakout v2.3, ILI9341 240×320, with touch and microSD (both unused)",
-        "use": "Each player's own game screen; chosen as the final screen on 2026-11-18"
+        "model": "Adafruit 1743: 3.2\" TFT touchscreen breakout, ILI9341 240×320, microSD slot (touch and SD unused)",
+        "use": "Each player's own game screen; the one in use is an old lab board, so 2 new ones were added on 11-21 ($34.95 each at Adafruit)"
       }
     },
     {
@@ -365,6 +365,20 @@
         "name": "microSD card",
         "model": "Adafruit 5252, 512 MB, FAT32 from the factory",
         "use": "Stores the sound files (/mp3/0001.mp3 …)"
+      }
+    },
+    {
+      "name": "4.5 V 电源",
+      "model": "Branden 建议，型号待他确认（常见做法是 3 节 AA 电池盒带开关，如 Adafruit 3287）",
+      "qty": 2,
+      "status": "choosing",
+      "iface": "—",
+      "owner": "binqi",
+      "use": "掌机离线供电；4.5 V 不能直接接 micro:bit（最高 3.6 V），和 5 V 升压方案二选一，待定",
+      "en": {
+        "name": "4.5 V supply",
+        "model": "Suggested by Branden, model to confirm with him (usually a 3×AA holder with switch, e.g. Adafruit 3287)",
+        "use": "Portable power for each handheld; 4.5 V must not go straight into the micro:bit (3.6 V max); this or the 5 V boost plan, to be decided"
       }
     },
     {
@@ -523,16 +537,16 @@
     },
     {
       "name": "洞洞板",
-      "model": "Adafruit 1609（老师现货）",
+      "model": "Adafruit 1609 Perma-Proto 半尺寸（布局和面包板一样）；老师现货，没有就 $4.50 / 块",
       "qty": 2,
       "status": "have",
       "iface": "—",
       "owner": "binqi",
-      "use": "后期焊接、装外壳",
+      "use": "把面包板上的电路照搬焊上去，比面包板牢；后期装外壳",
       "en": {
         "name": "Perfboard",
-        "model": "Adafruit 1609 (course stock)",
-        "use": "Soldering later, for the enclosure"
+        "model": "Adafruit 1609 Perma-Proto half size (same layout as a breadboard); course stock, else $4.50 each",
+        "use": "Solder the breadboard circuit 1:1 so it stops coming loose; goes into the enclosure"
       }
     },
     {
