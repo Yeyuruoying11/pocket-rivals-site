@@ -564,6 +564,20 @@
       }
     },
     {
+      "name": "透明 PET 板（全息比分台）",
+      "model": "Art3d 透明 PET 板 5 张装，8 × 10 英寸，1/16 英寸（约 1.6 mm）厚",
+      "qty": 1,
+      "status": "ordered",
+      "iface": "—",
+      "owner": "yihao",
+      "use": "中央板「全息」比分台：斜 45° 放在平放的屏幕上方反射画面（佩珀尔幻象），裁一块约 10 × 8 cm，四边撑平",
+      "en": {
+        "name": "Clear PET sheets (hologram scoreboard)",
+        "model": "Art3d clear PET sheets, 5-pack, 8 × 10 in, 1/16 in (~1.6 mm) thick",
+        "use": "The central board's 'hologram' scoreboard: tilted 45° above a screen lying face up (Pepper's ghost); cut about 10 × 8 cm and keep it flat"
+      }
+    },
+    {
       "name": "外壳与固定件",
       "model": "3D 打印 + 螺丝",
       "qty": 2,
@@ -727,6 +741,19 @@
           "detail": "The central board has no screen, so its on-board 5×5 matrix shows the connection status; during radio tests the number of lit columns shows the packet rate."
         },
         "kind": "actuator"
+      },
+      {
+        "id": "holo",
+        "name": "全息比分台（计划）",
+        "iface": "SPI",
+        "owner": "yihao",
+        "kind": "actuator",
+        "planned": true,
+        "detail": "加分项：中央板接一块 TFT 屏（旧的 3.2\" ILI9341 或备用 1.8\" ST7735，引脚和掌机一样 P13/P15/P16/P8）平放，上面斜 45° 一块透明 PET 板，画面反射后像浮在空中（佩珀尔幻象）。显示双方血条、轮到谁、赛车名次、排行榜，黑底，固件里把画面左右镜像。先保证两台掌机能对打，再做。",
+        "en": {
+          "name": "Hologram scoreboard (planned)",
+          "detail": "Stretch goal: a TFT on the central board (the old 3.2\" ILI9341 or a spare 1.8\" ST7735, same pins as the handhelds: P13/P15/P16/P8) lying face up under a clear PET sheet tilted 45°, so the picture appears to float (Pepper's ghost). Shows both pets' HP, whose turn, race positions and the leaderboard on black, mirrored in firmware. Only after the two handhelds can play each other."
+        }
       }
     ]
   },
