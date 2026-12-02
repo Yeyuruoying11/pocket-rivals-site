@@ -315,14 +315,14 @@
       "name": "彩色 TFT 屏",
       "model": "Adafruit 1743：3.2\" TFT 触摸屏 breakout，ILI9341 240×320，带 microSD 槽（触摸和 SD 都不用）",
       "qty": 2,
-      "status": "buy",
+      "status": "arrived",
       "iface": "SPI",
       "owner": "harvey",
-      "use": "每个玩家独立的游戏画面；现在用的是实验室的旧板，11-21 决定买 2 块新的（Adafruit $34.95 / 块）",
+      "use": "每个玩家独立的游戏画面；2 块新屏 12 月初已到",
       "en": {
         "name": "Color TFT screen",
         "model": "Adafruit 1743: 3.2\" TFT touchscreen breakout, ILI9341 240×320, microSD slot (touch and SD unused)",
-        "use": "Each player's own game screen; the one in use is an old lab board, so 2 new ones were added on 11-21 ($34.95 each at Adafruit)"
+        "use": "Each player's own game screen; the 2 new screens arrived in early December"
       }
     },
     {
@@ -369,16 +369,16 @@
     },
     {
       "name": "4.5 V 电源",
-      "model": "Branden 建议，型号待他确认（常见做法是 3 节 AA 电池盒带开关，如 Adafruit 3287）",
+      "model": "3 节 AA 电池盒（4.5 V），老师给的",
       "qty": 2,
-      "status": "choosing",
+      "status": "have",
       "iface": "—",
       "owner": "binqi",
-      "use": "掌机离线供电；4.5 V 不能直接接 micro:bit（最高 3.6 V），和 5 V 升压方案二选一，待定",
+      "use": "只接 MiniBoost 的 Vin，升到 5 V 给屏幕和 DFPlayer；不接 micro:bit",
       "en": {
         "name": "4.5 V supply",
-        "model": "Suggested by Branden, model to confirm with him (usually a 3×AA holder with switch, e.g. Adafruit 3287)",
-        "use": "Portable power for each handheld; 4.5 V must not go straight into the micro:bit (3.6 V max); this or the 5 V boost plan, to be decided"
+        "model": "3×AA battery holder (4.5 V), from the instructor",
+        "use": "Only into the MiniBoost Vin, boosted to 5 V for the screen and DFPlayer; never into the micro:bit"
       }
     },
     {
@@ -514,11 +514,11 @@
       "status": "have",
       "iface": "—",
       "owner": "binqi",
-      "use": "掌机离线供电：直接接 micro:bit 电池口，同一组经升压供 DFPlayer + TFT",
+      "use": "micro:bit 单独用一组 2×AAA（3 V）插电池口；和 4.5 V 那组共地",
       "en": {
         "name": "Battery holder + AAA cells",
         "model": "SparkFun 15101 2×AAA with switch (course stock)",
-        "use": "Portable power: straight into the micro:bit battery port, and through the boost to the DFPlayer + TFT"
+        "use": "The micro:bit has its own 2×AAA pack (3 V) in its battery port; common ground with the 4.5 V pack"
       }
     },
     {
