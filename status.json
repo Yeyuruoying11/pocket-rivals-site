@@ -1083,15 +1083,15 @@
       "pins": "不占边缘引脚",
       "use": "潮影攻击测试（倾斜掌机）",
       "owner": "",
-      "status": "todo",
-      "verify": "装进机壳后的轴向，舒适的倾斜角度",
+      "status": "doing",
+      "verify": "12-02 驱动已写（lib/accel.c，AI 辅助，docs/drivers-explained.md 讲解），能编译，未上板；上板确认 WHO_AM_I=0x33、三个轴的方向",
       "plan": "planned",
       "en": {
         "name": "Accelerometer (planned)",
         "iface": "On-board I2C, LSM303AGR",
         "pins": "No edge pins used",
         "use": "Tide's attack trial (tilt the handheld)",
-        "verify": "Axis directions once in the case; a comfortable tilt range"
+        "verify": "Driver written on 12-02 (lib/accel.c, AI-assisted, explained in docs/drivers-explained.md), compiles, not yet on the board; check WHO_AM_I = 0x33 and the axis directions"
       }
     },
     {
@@ -1102,15 +1102,15 @@
       "pins": "P19 / P20",
       "use": "赛车左右划手擦浪花、冒险手托升降门",
       "owner": "",
-      "status": "todo",
-      "verify": "离传感器约 5–15 cm 左右划手能认出方向；手靠近时接近值变大；在演示教室的灯光下也正常",
+      "status": "doing",
+      "verify": "12-02 驱动已写（lib/gesture.c + gesture_decode.c，AI 辅助，主机测试 79 项过），能编译，未上板；上板确认 ID=0xAB、划手方向、灯光误触发",
       "plan": "planned",
       "en": {
         "name": "Gesture sensor (planned)",
         "iface": "I2C, APDS-9960 at 0x39, chained on Qwiic after the joystick; polls the gesture FIFO and decodes left / right / up / down, reads proximity 0–255 (INT not wired)",
         "pins": "P19 / P20",
         "use": "Racing: swipe to wipe off spray; adventure: hold up the lift gate",
-        "verify": "Left / right swipes recognised at about 5–15 cm; proximity rises as the hand comes closer; works under the demo-room lights"
+        "verify": "Driver written on 12-02 (lib/gesture.c + gesture_decode.c, AI-assisted, 79 host checks pass), compiles, not yet on the board; check ID = 0xAB, swipe directions and false triggers under lab lights"
       }
     },
     {
