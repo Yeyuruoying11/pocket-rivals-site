@@ -744,15 +744,15 @@
       },
       {
         "id": "holo",
-        "name": "全息比分台（计划）",
+        "name": "全息比分台",
         "iface": "SPI",
         "owner": "yihao",
         "kind": "actuator",
         "planned": true,
-        "detail": "加分项：中央板接一块 TFT 屏（旧的 3.2\" ILI9341 或备用 1.8\" ST7735，引脚和掌机一样 P13/P15/P16/P8）平放，上面斜 45° 一块透明 PET 板，画面反射后像浮在空中（佩珀尔幻象）。显示双方血条、轮到谁、赛车名次、排行榜，黑底，固件里把画面左右镜像。先保证两台掌机能对打，再做。",
+        "detail": "加分项：中央板接一块 3.2\" ILI9341（引脚和掌机一样 P13/P15/P16/P8）平放，上面斜 45° 一块透明 PET 板，画面反射后像浮在空中（佩珀尔幻象）。软件已完成（make flash HOLO=1）：大厅显示双方名字和比分，对战显示双方宠物、血条、轮到谁、伤害数字，结束画面显示胜者，赛车显示圈数和领先；纯黑底，固件里把画面上下翻转。原理已用手机 + PET 板验证，还没在中央板上实测。",
         "en": {
-          "name": "Hologram scoreboard (planned)",
-          "detail": "Stretch goal: a TFT on the central board (the old 3.2\" ILI9341 or a spare 1.8\" ST7735, same pins as the handhelds: P13/P15/P16/P8) lying face up under a clear PET sheet tilted 45°, so the picture appears to float (Pepper's ghost). Shows both pets' HP, whose turn, race positions and the leaderboard on black, mirrored in firmware. Only after the two handhelds can play each other."
+          "name": "Hologram scoreboard",
+          "detail": "Stretch goal: a 3.2\" ILI9341 on the central board (same pins as the handhelds: P13/P15/P16/P8) lying face up under a clear PET sheet tilted 45°, so the picture appears to float (Pepper's ghost). The software is done (make flash HOLO=1): the lobby shows both names and the score, the battle both pets, HP bars, whose turn and the damage numbers, the game over the winner, the race laps and the leader; pure black background, flipped top to bottom in firmware. The principle was checked with a phone and the PET sheet; not yet tried on the central board."
         }
       }
     ]
@@ -867,6 +867,18 @@
         "en": {
           "name": "Single-player computer opponent",
           "detail": "With make BOT=1 the central runs a computer P2 on the real player_core + controls, pressing keys like the simulator's bot and following P1 through votes, ready and rematches, so one handheld can play a battle. test_bot.c plays 4 battles with rematches and a leave."
+        }
+      },
+      {
+        "id": "holo",
+        "name": "全息比分台",
+        "file": "lib/holo.c",
+        "owner": "yihao",
+        "status": "done",
+        "detail": "中央板 make HOLO=1 时驱动自己的 ILI9341：每 50 ms 从 central_core 读出状态画一帧（只发变了的块）。大厅、对战（血条、轮到谁、伤害 / 回血数字和受击闪白）、结束画面、赛车（倒计时、圈数、领先）。黑底、上下翻转给 45° PET 板反射用（HOLO_FLIP=0 关掉翻转直接看屏）。test_holo.c 检查画面并跑一整局电脑对电脑。",
+        "en": {
+          "name": "Hologram scoreboard",
+          "detail": "With make HOLO=1 the central drives its own ILI9341: every 50 ms it reads central_core's state and draws a frame (only changed blocks are sent). Lobby, battle (HP bars, whose turn, damage / heal numbers and a white hit flash), game over, and racing (countdown, laps, leader). Black background, flipped top to bottom for the 45° PET sheet (HOLO_FLIP=0 turns the flip off to view the screen directly). test_holo.c checks the screens and plays a whole bot-vs-bot battle."
         }
       },
       {
