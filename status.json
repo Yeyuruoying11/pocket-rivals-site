@@ -830,6 +830,42 @@
           "name": "Sound scheduling",
           "detail": "Decides which sound plays when: the on-board speaker plays UI sounds, rhythm cues and the engine (at a quarter of the sfx level), the DFPlayer plays sound effects by priority; the sound table is generated from the simulator. The speaker and DFPlayer drivers are in the driver list."
         }
+      },
+      {
+        "id": "title",
+        "name": "标题页和片尾",
+        "file": "lib/scr_title.c",
+        "owner": "yihao",
+        "status": "done",
+        "detail": "开机先看到 POCKET RIVALS 标题页：三只宠物蹦跳进场、字母逐个掉落的入场动画，B 看制作名单（CE346、西北大学、组员、指导老师）。菜单里的「标题」格随时可以回来，大厅和投票都保留。",
+        "en": {
+          "name": "Title and credits",
+          "detail": "The POCKET RIVALS title page at boot: the three pets hop in and the letters drop one by one; B shows the credits (CE346, Northwestern, the team, the instructor). The Title cell in the menu comes back here any time, keeping the lobby and votes."
+        }
+      },
+      {
+        "id": "battle_bg",
+        "name": "对战场地",
+        "file": "lib/battle_bg.c · scr_lobby.c",
+        "owner": "yihao",
+        "status": "done",
+        "detail": "对战时宠物身后的场景：树林、火山、沙湾、星空、极地，各有小动画（萤火虫、火星、浪花、星星、雪花）。大厅里各自选场地，中央板开局时决定用哪个；出招测试和格挡时背景静止。",
+        "en": {
+          "name": "Battle arenas",
+          "detail": "Scenes behind the pets in a battle: forest, volcano, beach, night and snow, each with a small animation (fireflies, sparks, waves, stars, snow). Each player picks one in the lobby and the central board decides at the start; the scene holds still during trials and blocks."
+        }
+      },
+      {
+        "id": "fight_ui",
+        "name": "单挑画面",
+        "file": "lib/fight_draw.c · fight_sprites.c",
+        "owner": "yihao",
+        "status": "done",
+        "detail": "横版格斗「单挑」的掌机画面：选人、木偶小人（走、跳、三连拳、防守、必杀、受击、KO）、血条和能量条、局数横幅、结算。也可以和机器人打。",
+        "en": {
+          "name": "Fight screens",
+          "detail": "Handheld screens for the side-view fight mode: picking, puppet fighters (walk, jump, three-hit combo, guard, special, hit, KO), HP and energy bars, round banners and results. Also playable against the robot."
+        }
       }
     ],
     "central": [
@@ -1001,6 +1037,18 @@
         "en": {
           "name": "Font tool",
           "detail": "Cuts the few hundred Chinese characters and English letters actually used in the interface from the open-source pixel font Fusion Pixel 12px (OFL) to generate the simulator font and, later, a C font for the firmware."
+        }
+      },
+      {
+        "id": "fight_core",
+        "name": "单挑规则",
+        "file": "lib/fight_core.c · fight_config.h",
+        "owner": "yihao",
+        "status": "done",
+        "detail": "横版格斗的规则，由中央板裁决：320 px 舞台，40 Hz 整数模拟，走、跳、防守、三连击、三只宠物各自的必杀（火球、浪冲、藤蔓拉近），三局两胜。协议 MSG_FIGHT_INPUT 0x05 / MSG_FIGHT_STATE 0x46。",
+        "en": {
+          "name": "Fight rules",
+          "detail": "Rules for the side-view fight, run by the central board: a 320 px stage, 40 Hz integer simulation, walk, jump, guard, three-hit combos, a special per pet (fireball, wave dash, vine pull), best of three. Messages MSG_FIGHT_INPUT 0x05 / MSG_FIGHT_STATE 0x46."
         }
       }
     ]
