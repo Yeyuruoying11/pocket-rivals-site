@@ -801,16 +801,16 @@
         "file": "lib/player_core.c",
         "owner": "yihao",
         "status": "done",
-        "detail": "协议 v6：开机发 HELLO，收大厅消息，投票 / 准备 / 暂停 / 再来一局这些会话动作排队重发直到 ACK；把意图变成带 step_id 的动作；防守时按按键的精确时刻在本机判定连续格挡，不受无线延迟影响。编译时加 UI_V5_ONLY 仍是 v5。",
+        "detail": "协议 v6：开机发 HELLO，收大厅消息，投票 / 准备 / 暂停 / 再来一局这些会话动作排队重发直到 ACK；把意图变成带 step_id 的动作；防守时按按键的精确时刻在本机判定连续格挡，不受无线延迟影响。编译时加 UI_NO_MENUS=1 仍是 v5。",
         "en": {
           "name": "Player protocol",
-          "detail": "Protocol v6: sends HELLO at boot, follows the lobby message, and queues session actions (vote / ready / pause / rematch) until ACKed; turns intents into step-tagged actions; judges the defend chain locally at the exact press time, unaffected by radio delay. Building with UI_V5_ONLY keeps v5."
+          "detail": "Protocol v6: sends HELLO at boot, follows the lobby message, and queues session actions (vote / ready / pause / rematch) until ACKed; turns intents into step-tagged actions; judges the defend chain locally at the exact press time, unaffected by radio delay. Building with UI_NO_MENUS=1 keeps v5."
         }
       },
       {
         "id": "screen",
         "name": "绘图核心与界面",
-        "file": "lib/gfx.c · ui.c · ui_battle.c · ui_t1.c · scr_*.c",
+        "file": "lib/gfx.c · ui.c · ui_battle.c · ui_menu.c · scr_*.c",
         "owner": "harvey",
         "status": "doing",
         "detail": "16 色 4 bpp 双缓冲、按 8×8 块只刷新变化的部分；对战画面、T1 会话画面（连接、选模式、大厅、暂停、信号）、排行榜画面和赛车画面（选赛道 / 车手、比赛、结算）都已经和模拟器逐像素一致；设置、资料和冒险画面还没做。屏是 3.2\" ILI9341，画布 ×1.5 放大显示（lib/tft_ili9341.c），驱动见驱动清单。",
