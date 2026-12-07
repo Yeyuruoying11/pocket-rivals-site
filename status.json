@@ -825,10 +825,10 @@
         "file": "lib/audio.c · audio_table.c",
         "owner": "harvey",
         "status": "done",
-        "detail": "决定什么时候放什么声音：板载喇叭放界面音、节奏音和引擎声（音量只有音效的 1/4），DFPlayer 按优先级放音效；标题页、赛车、对战有循环背景音乐（CC0），音乐放着时音效用 DFPlayer 的插播命令放，放完音乐接着原位置继续；音效表从模拟器自动生成。喇叭和 DFPlayer 的驱动见驱动清单。",
+        "detail": "决定什么时候放什么声音：板载喇叭放界面音、节奏音和引擎声（音量只有音效的 1/4），DFPlayer 按优先级放音效；标题页、赛车、对战有循环背景音乐（CC0），音乐放着时来了音效就先停音乐，音效放完 0.3 秒后音乐重新开始（我们的 DFPlayer 不支持插播命令）；音效表从模拟器自动生成。喇叭和 DFPlayer 的驱动见驱动清单。",
         "en": {
           "name": "Sound scheduling",
-          "detail": "Decides which sound plays when: the on-board speaker plays UI sounds, rhythm cues and the engine (at a quarter of the sfx level), the DFPlayer plays sound effects by priority; the title, race and battle screens loop background music (CC0), and while it plays, effects go out as DFPlayer adverts so the music resumes where it was; the sound table is generated from the simulator. The speaker and DFPlayer drivers are in the driver list."
+          "detail": "Decides which sound plays when: the on-board speaker plays UI sounds, rhythm cues and the engine (at a quarter of the sfx level), the DFPlayer plays sound effects by priority; the title, race and battle screens loop background music (CC0), and an effect stops the music, which starts over 0.3 s after it (our DFPlayers garble the advert command); the sound table is generated from the simulator. The speaker and DFPlayer drivers are in the driver list."
         }
       },
       {
